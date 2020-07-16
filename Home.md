@@ -35,7 +35,6 @@ Collect the data from 'Kaggle'
 
 ![image](https://user-images.githubusercontent.com/44600628/87579679-45582f00-c711-11ea-8226-3a66dc41e85b.png)
 
-![image](https://user-images.githubusercontent.com/44600628/87579772-6b7dcf00-c711-11ea-8b8b-dfd58db1016f.png)
 
 ### Data Value Changes
 * Unusable Data
@@ -47,6 +46,24 @@ Collect the data from 'Kaggle'
 
 * Label Encoding
 ![image](https://user-images.githubusercontent.com/44600628/87579991-c44d6780-c711-11ea-92de-87d7d22eaed4.png)
+
+* Merge
+![image](https://user-images.githubusercontent.com/44600628/87624332-79a80b80-c762-11ea-9f0a-e3dac56868f4.png)
+
+### Feature Engineering
+* Scaling
+![image](https://user-images.githubusercontent.com/44600628/87624393-a6f4b980-c762-11ea-912a-6ae509edeba0.png)
+
+## 5. Data Analysis
+### K-Means
+![image](https://user-images.githubusercontent.com/44600628/87624650-35693b00-c763-11ea-8537-6252b55356b9.png)
+
+### DB-Scan
+![image](https://user-images.githubusercontent.com/44600628/87624716-56ca2700-c763-11ea-9ad9-8e8f43f72b4e.png)
+
+### EM
+![image](https://user-images.githubusercontent.com/44600628/87624753-73665f00-c763-11ea-87e9-8ad1d80a1c38.png)
+
 
 
 
