@@ -25,6 +25,8 @@ Use the Country.csv & Indicators.csv file.
 ## 2. Data Curation
 Collect the data from 'Kaggle'
 
+https://www.kaggle.com/worldbank/world-development-indicators
+
 ## 3. Data Inspection
 
 ![image](https://user-images.githubusercontent.com/44600628/87579418-d37fe580-c710-11ea-8781-4ed4e220293c.png)
